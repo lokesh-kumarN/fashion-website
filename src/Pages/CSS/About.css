@@ -1,0 +1,36 @@
+/* src/Pages/CSS/About.css */
+.about {
+  width: 90%;
+  padding: 50px 80px;
+  background-color: #fff;
+}
+
+.about-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a1a4b;
+  margin-bottom: 40px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 90px;
+  flex-wrap: wrap;
+}
+
+.about-img img {
+  width: 400px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.about-text {
+  max-width: 600px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+}
+

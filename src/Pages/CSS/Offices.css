@@ -1,0 +1,17 @@
+.offices-container {
+  text-align: center;
+  margin: 50px auto;
+  padding: 20px;
+  max-width: 800px;
+  background: #f1f8e9;
+  border-radius: 12px;
+}
+
+.offices-container h1 {
+  color: #388e3c;
+}
+
+.offices-container p {
+  font-size: 18px;
+  line-height: 1.6;
+}

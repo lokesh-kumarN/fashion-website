@@ -1,0 +1,149 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background:darkblue;
+  padding: 10px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.nav-logo img {
+  height: 86px;       
+  width: auto;        
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+.nav-logo img:hover {
+  transform: scale(1.05);   
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-menu li {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-menu li a {
+  color: white;         
+  text-decoration: none; 
+  transition: color 0.3s ease;
+}
+
+.nav-menu li:hover {
+  color: #ffcc00; 
+  cursor: pointer;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 40%;
+  max-width: 400px;
+}
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+  font-size: 1rem;
+}
+.search-bar button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  background-color: Red;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.search-bar button:hover {
+  background-color: #e0356f;
+}
+
+.nav-menu hr {
+  border: none;
+  height: 2px;
+  background: #ffcc00; 
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+}
+
+.nav-login-cart button {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: white;
+  color: darkblue;
+  transition: 0.3s;
+}
+
+.nav-login-cart button:hover {
+  background: #ffcc00;
+  color: #0a1a45;
+}
+
+.nav-login-cart img {
+  position: relative;
+  width: 28px;
+  height: 28px;
+}
+
+.nav-cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 12px;
+  background: red;
+  color: white;
+  font-weight: bold;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .nav-login-cart {
+    margin-top: 10px;
+    gap: 20px;
+  }
+}

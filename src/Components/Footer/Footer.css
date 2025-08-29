@@ -1,0 +1,138 @@
+.footer {
+  width: 100%;
+  background: linear-gradient(135deg, #0a1a45, #1c2b6c); /* dark gradient */
+  color: #fff;
+  padding: 30px 10px 15px;
+  margin-top: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 204, 0, 0.1); /* subtle design glow */
+  border-radius: 50%;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  z-index: 1;
+  position: relative;
+}
+
+/* Logo Section */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo img {
+  height: 80px;
+  width: auto;
+}
+
+/* Links Section */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.footer-links li:hover {
+  color: #ffcc00;
+  transform: translateY(-2px);
+}
+
+/* Social Icons */
+.footer-social-icon {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-icons-container {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-icons-container img {
+  width: 22px;
+  height: 22px;
+  filter: invert(1);
+}
+
+.footer-icons-container:hover {
+  background: #ffcc00;
+  transform: scale(1.15);
+}
+
+.footer-icons-container:hover img {
+  filter: invert(0);
+}
+
+/* Copyright */
+.footer-copyright {
+  text-align: Left;
+  margin-top: 30px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+
+.footer-copyright hr {
+  border: none;
+  height: 1px;
+  width: 80%;
+  background: rgba(255,255,255,0.3);
+  margin: 15px auto;
+  border-radius: 2px;
+}
+.footer-designname{
+  text-align: right;
+}
+.footer-designname h4{
+  color: #4da6ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.footer-designname h4:hover{
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .footer-logo p {
+    font-size: 28px;
+  }
+}

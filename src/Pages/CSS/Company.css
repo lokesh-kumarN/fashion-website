@@ -1,0 +1,17 @@
+.company-container {
+  text-align: center;
+  margin: 50px auto;
+  padding: 20px;
+  max-width: 800px;
+  background: #e3f2fd;
+  border-radius: 12px;
+}
+
+.company-container h1 {
+  color: #1976d2;
+}
+
+.company-container p {
+  font-size: 18px;
+  line-height: 1.3;
+}

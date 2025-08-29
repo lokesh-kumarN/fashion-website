@@ -1,0 +1,87 @@
+/* Product.css */
+
+/* General page styling */
+.product-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Breadcrums styling */
+.breadcrumbs-container {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+.breadcrumbs-container a {
+  color: #ff6f61;
+  text-decoration: none;
+  margin-right: 5px;
+}
+.breadcrumbs-container a:hover {
+  text-decoration: underline;
+}
+
+/* Product display styling */
+.product-display-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Description Box styling */
+.description-box {
+  background-color: #fff8f0;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  line-height: 1.6;
+}
+
+/* Related Products styling */
+.related-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+.related-products .product-card {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.related-products .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .product-display-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .related-products {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .related-products {
+    grid-template-columns: 1fr;
+  }
+}
